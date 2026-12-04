@@ -1,6 +1,6 @@
 [
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "1719",
+        "Filtered prefixes @ https://lg.ams-ix.net": "1720",
         "ASN": "328092",
         "AS-NAME": "SUD TELECOM SOLUTIONS - SUD TELECOM SOLUTIONS",
         "AS Rank": "9580",
@@ -9,7 +9,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/328092"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "812",
+        "Filtered prefixes @ https://lg.ams-ix.net": "814",
         "ASN": "4761",
         "AS-NAME": "INDOSAT-INP-AP - INDOSAT Internet Network Provider",
         "AS Rank": "365",
@@ -18,7 +18,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/4761"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "754",
+        "Filtered prefixes @ https://lg.ams-ix.net": "758",
         "ASN": "9583",
         "AS-NAME": "SIFY-AS-IN - Sify Limited",
         "AS Rank": "94",
@@ -27,7 +27,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/9583"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "718",
+        "Filtered prefixes @ https://lg.ams-ix.net": "720",
         "ASN": "4230",
         "AS-NAME": "AS4230 - CLARO S.A.",
         "AS Rank": "51",
@@ -36,7 +36,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/4230"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "592",
+        "Filtered prefixes @ https://lg.ams-ix.net": "622",
         "ASN": "6939",
         "AS-NAME": "HURRICANE - Hurricane Electric LLC",
         "AS Rank": "7",
@@ -45,7 +45,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/6939"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "534",
+        "Filtered prefixes @ https://lg.ams-ix.net": "536",
         "ASN": "47794",
         "AS-NAME": "ATHEEB-AS Etihad GO Company For communications",
         "AS Rank": "1137",
@@ -63,7 +63,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/3216"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "316",
+        "Filtered prefixes @ https://lg.ams-ix.net": "312",
         "ASN": "4775",
         "AS-NAME": "GLOBE-TELECOM-AS - Globe Telecoms",
         "AS Rank": "382",
@@ -99,7 +99,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/12695"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "202",
+        "Filtered prefixes @ https://lg.ams-ix.net": "200",
         "ASN": "6204",
         "AS-NAME": "ZET-NET ZET Communications S.R.L.",
         "AS Rank": "79",
@@ -181,21 +181,21 @@
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "64",
+        "ASN": "13194",
+        "AS-NAME": "BITE UAB \"Bite Lietuva\"",
+        "AS Rank": "348",
+        "Source": "RIPE",
+        "Country": "LT",
+        "PeeringDB link": "https://www.peeringdb.com/asn/13194"
+    },
+    {
+        "Filtered prefixes @ https://lg.ams-ix.net": "64",
         "ASN": "61955",
         "AS-NAME": "ColocationIX-AS ColocationIX GmbH",
         "AS Rank": "3668",
         "Source": "RIPE",
         "Country": "DE",
         "PeeringDB link": "https://www.peeringdb.com/asn/61955"
-    },
-    {
-        "Filtered prefixes @ https://lg.ams-ix.net": "62",
-        "ASN": "1103",
-        "AS-NAME": "SURFNET-NL SURF B.V.",
-        "AS Rank": "1212",
-        "Source": "RIPE",
-        "Country": "NL",
-        "PeeringDB link": "https://www.peeringdb.com/asn/1103"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "62",
@@ -208,12 +208,21 @@
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "62",
-        "ASN": "45629",
-        "AS-NAME": "JASTEL-NETWORK-TH-AP - JasTel Network International Gateway",
-        "AS Rank": "416",
+        "ASN": "134548",
+        "AS-NAME": "DXTL-HK - DXTL Tseung Kwan O Service",
+        "AS Rank": "4289",
         "Source": "APNIC",
-        "Country": "TH",
-        "PeeringDB link": "https://www.peeringdb.com/asn/45629"
+        "Country": "HK",
+        "PeeringDB link": "https://www.peeringdb.com/asn/134548"
+    },
+    {
+        "Filtered prefixes @ https://lg.ams-ix.net": "61",
+        "ASN": "1103",
+        "AS-NAME": "SURFNET-NL SURF B.V.",
+        "AS Rank": "1212",
+        "Source": "RIPE",
+        "Country": "NL",
+        "PeeringDB link": "https://www.peeringdb.com/asn/1103"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "58",
@@ -226,12 +235,12 @@
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "58",
-        "ASN": "55818",
-        "AS-NAME": "MCIX-AS-AP - MC-IX Matrix Internet Exchange RS-1",
-        "AS Rank": "29633",
+        "ASN": "45629",
+        "AS-NAME": "JASTEL-NETWORK-TH-AP - JasTel Network International Gateway",
+        "AS Rank": "416",
         "Source": "APNIC",
-        "Country": "ID",
-        "PeeringDB link": "https://www.peeringdb.com/asn/55818"
+        "Country": "TH",
+        "PeeringDB link": "https://www.peeringdb.com/asn/45629"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "56",
@@ -252,15 +261,6 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/5713"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "53",
-        "ASN": "57463",
-        "AS-NAME": "NetIX NetIX Communications JSC",
-        "AS Rank": "80790",
-        "Source": "RIPE",
-        "Country": "BG",
-        "PeeringDB link": "https://www.peeringdb.com/asn/57463"
-    },
-    {
         "Filtered prefixes @ https://lg.ams-ix.net": "52",
         "ASN": "4651",
         "AS-NAME": "NTPCL-AS-AP - National Telecom Public Company Limited",
@@ -270,22 +270,22 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/4651"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "52",
-        "ASN": "134548",
-        "AS-NAME": "DXTL-HK - DXTL Tseung Kwan O Service",
-        "AS Rank": "4289",
-        "Source": "APNIC",
-        "Country": "HK",
-        "PeeringDB link": "https://www.peeringdb.com/asn/134548"
+        "Filtered prefixes @ https://lg.ams-ix.net": "45",
+        "ASN": "57463",
+        "AS-NAME": "NetIX NetIX Communications JSC",
+        "AS Rank": "80790",
+        "Source": "RIPE",
+        "Country": "BG",
+        "PeeringDB link": "https://www.peeringdb.com/asn/57463"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "44",
-        "ASN": "13194",
-        "AS-NAME": "BITE UAB \"Bite Lietuva\"",
-        "AS Rank": "348",
-        "Source": "RIPE",
-        "Country": "LT",
-        "PeeringDB link": "https://www.peeringdb.com/asn/13194"
+        "Filtered prefixes @ https://lg.ams-ix.net": "42",
+        "ASN": "55818",
+        "AS-NAME": "MCIX-AS-AP - MC-IX Matrix Internet Exchange RS-1",
+        "AS Rank": "29633",
+        "Source": "APNIC",
+        "Country": "ID",
+        "PeeringDB link": "https://www.peeringdb.com/asn/55818"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "36",
@@ -324,22 +324,13 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/29119"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "30",
+        "Filtered prefixes @ https://lg.ams-ix.net": "32",
         "ASN": "44735",
         "AS-NAME": "SIP-ASN Nova hf",
         "AS Rank": "984",
         "Source": "RIPE",
         "Country": "IS",
         "PeeringDB link": "https://www.peeringdb.com/asn/44735"
-    },
-    {
-        "Filtered prefixes @ https://lg.ams-ix.net": "30",
-        "ASN": "57304",
-        "AS-NAME": "RETNRU-AS JSC \"RetnNet\"",
-        "AS Rank": "34",
-        "Source": "RIPE",
-        "Country": "RU",
-        "PeeringDB link": "https://www.peeringdb.com/asn/57304"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "30",
@@ -360,6 +351,24 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/20764"
     },
     {
+        "Filtered prefixes @ https://lg.ams-ix.net": "24",
+        "ASN": "199524",
+        "AS-NAME": "GCORE G-Core Labs S.A.",
+        "AS Rank": "363",
+        "Source": "RIPE",
+        "Country": "LU",
+        "PeeringDB link": "https://www.peeringdb.com/asn/199524"
+    },
+    {
+        "Filtered prefixes @ https://lg.ams-ix.net": "22",
+        "ASN": "1031",
+        "AS-NAME": "PEER1-1031 - PEER 1031 LLC",
+        "AS Rank": "21",
+        "Source": "ARIN",
+        "Country": "US",
+        "PeeringDB link": "https://www.peeringdb.com/asn/1031"
+    },
+    {
         "Filtered prefixes @ https://lg.ams-ix.net": "22",
         "ASN": "29091",
         "AS-NAME": "ipNX Nigeria Limited - ipNX Nigeria Limited",
@@ -367,15 +376,6 @@
         "Source": "AFRINIC",
         "Country": "NG",
         "PeeringDB link": "https://www.peeringdb.com/asn/29091"
-    },
-    {
-        "Filtered prefixes @ https://lg.ams-ix.net": "20",
-        "ASN": "1031",
-        "AS-NAME": "PEER1-1031 - PEER 1031 LLC",
-        "AS Rank": "21",
-        "Source": "ARIN",
-        "Country": "US",
-        "PeeringDB link": "https://www.peeringdb.com/asn/1031"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "20",
@@ -394,15 +394,6 @@
         "Source": "RIPE",
         "Country": "RS",
         "PeeringDB link": "https://www.peeringdb.com/asn/15958"
-    },
-    {
-        "Filtered prefixes @ https://lg.ams-ix.net": "20",
-        "ASN": "199524",
-        "AS-NAME": "GCORE G-Core Labs S.A.",
-        "AS Rank": "363",
-        "Source": "RIPE",
-        "Country": "LU",
-        "PeeringDB link": "https://www.peeringdb.com/asn/199524"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "20",
@@ -439,6 +430,15 @@
         "Source": "RIPE",
         "Country": "NL",
         "PeeringDB link": "https://www.peeringdb.com/asn/57043"
+    },
+    {
+        "Filtered prefixes @ https://lg.ams-ix.net": "18",
+        "ASN": "57304",
+        "AS-NAME": "RETNRU-AS JSC \"RetnNet\"",
+        "AS Rank": "34",
+        "Source": "RIPE",
+        "Country": "RU",
+        "PeeringDB link": "https://www.peeringdb.com/asn/57304"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "18",
@@ -487,6 +487,15 @@
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "14",
+        "ASN": "8801",
+        "AS-NAME": "ROCKETFIBRE Rocket Fibre Ltd",
+        "AS Rank": "927",
+        "Source": "RIPE",
+        "Country": "GB",
+        "PeeringDB link": "https://www.peeringdb.com/asn/8801"
+    },
+    {
+        "Filtered prefixes @ https://lg.ams-ix.net": "14",
         "ASN": "12400",
         "AS-NAME": "PARTNER-AS Partner Communications Ltd.",
         "AS Rank": "349",
@@ -495,7 +504,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/12400"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "14",
+        "Filtered prefixes @ https://lg.ams-ix.net": "12",
         "ASN": "13237",
         "AS-NAME": "LAMBDANET-AS euNetworks GmbH",
         "AS Rank": "202",
@@ -511,15 +520,6 @@
         "Source": "APNIC",
         "Country": "AU",
         "PeeringDB link": "https://www.peeringdb.com/asn/38880"
-    },
-    {
-        "Filtered prefixes @ https://lg.ams-ix.net": "9",
-        "ASN": "328316",
-        "AS-NAME": "Point d'Atterissement Virtuel - Burkina Faso - Point d'Atterissement Virtuel - Burkina Faso",
-        "AS Rank": "3226",
-        "Source": "AFRINIC",
-        "Country": "BF",
-        "PeeringDB link": "https://www.peeringdb.com/asn/328316"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "9",
@@ -558,6 +558,15 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/8772"
     },
     {
+        "Filtered prefixes @ https://lg.ams-ix.net": "8",
+        "ASN": "39889",
+        "AS-NAME": "DCS-Networks-AS Fredrik Holmqvist",
+        "AS Rank": "1910",
+        "Source": "RIPE",
+        "Country": "SE",
+        "PeeringDB link": "https://www.peeringdb.com/asn/39889"
+    },
+    {
         "Filtered prefixes @ https://lg.ams-ix.net": "6",
         "ASN": "1267",
         "AS-NAME": "ASN-WINDTRE WIND TRE S.P.A.",
@@ -574,15 +583,6 @@
         "Source": "APNIC",
         "Country": "TW",
         "PeeringDB link": "https://www.peeringdb.com/asn/3462"
-    },
-    {
-        "Filtered prefixes @ https://lg.ams-ix.net": "6",
-        "ASN": "4229",
-        "AS-NAME": "ZEN-NET - Zenlayer Inc",
-        "AS Rank": "64",
-        "Source": "ARIN",
-        "Country": "US",
-        "PeeringDB link": "https://www.peeringdb.com/asn/4229"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "6",
@@ -628,15 +628,6 @@
         "Source": "ARIN",
         "Country": "US",
         "PeeringDB link": "https://www.peeringdb.com/asn/36351"
-    },
-    {
-        "Filtered prefixes @ https://lg.ams-ix.net": "6",
-        "ASN": "39889",
-        "AS-NAME": "DCS-Networks-AS Fredrik Holmqvist",
-        "AS Rank": "1910",
-        "Source": "RIPE",
-        "Country": "SE",
-        "PeeringDB link": "https://www.peeringdb.com/asn/39889"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "6",
@@ -1114,15 +1105,6 @@
         "Source": "RIPE",
         "Country": "NL",
         "PeeringDB link": "https://www.peeringdb.com/asn/204805"
-    },
-    {
-        "Filtered prefixes @ https://lg.ams-ix.net": "2",
-        "ASN": "206446",
-        "AS-NAME": "CLOUDLEASE CLOUD LEASE Ltd",
-        "AS Rank": "2028",
-        "Source": "RIPE",
-        "Country": "IL",
-        "PeeringDB link": "https://www.peeringdb.com/asn/206446"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "2",
