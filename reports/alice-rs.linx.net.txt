@@ -5,9 +5,9 @@ Filtered prefixes @ https://alice-rs.linx.net | ASN | AS-NAME | AS Rank | Source
 95 | 4800 | LINTASARTA-AS-AP - PT Aplikanusa Lintasarta | 112 | APNIC | ID | https://www.peeringdb.com/asn/4800
 82 | 4775 | GLOBE-TELECOM-AS - Globe Telecoms | 381 | APNIC | PH | https://www.peeringdb.com/asn/4775
 56 | 7713 | telkomnet-as-ap - PT Telekomunikasi Indonesia | 57 | APNIC | ID | https://www.peeringdb.com/asn/7713
-54 | 39386 | STC-IGW-AS Saudi Telecom Company JSC | 321 | RIPE | SA | https://www.peeringdb.com/asn/39386
+54 | 39386 | NA | 321 | RIPE | SA | https://www.peeringdb.com/asn/39386
+52 | 4651 | NTPCL-AS-AP - National Telecom Public Company Limited | 210 | APNIC | TH | https://www.peeringdb.com/asn/4651
 51 | 37662 | West Indian Ocean Cable Company - West Indian Ocean Cable Company | 88 | AFRINIC | MU | https://www.peeringdb.com/asn/37662
-47 | 4651 | NTPCL-AS-AP - National Telecom Public Company Limited | 210 | APNIC | TH | https://www.peeringdb.com/asn/4651
 35 | 37119 | UNITEL SA - UNITEL SA | 1325 | AFRINIC | AO | https://www.peeringdb.com/asn/37119
 34 | 2018 | Tertiary Education and Research Network of South Africa - Tertiary Education and Research Network of South Africa | 3108 | AFRINIC | ZA | https://www.peeringdb.com/asn/2018
 29 | 30844 | LIQUID-AS Liquid Telecommunications Ltd | 113 | RIPE | GB | https://www.peeringdb.com/asn/30844
@@ -33,13 +33,13 @@ Filtered prefixes @ https://alice-rs.linx.net | ASN | AS-NAME | AS Rank | Source
 5 | 37468 | Angola Cables - Angola Cables | 22 | AFRINIC | AO | https://www.peeringdb.com/asn/37468
 5 | 37678 | BOTSWANA FIBRE NETWORKS (Proprietary) Limited - BOTSWANA FIBRE NETWORKS (Proprietary) Limited | 1648 | AFRINIC | BW | https://www.peeringdb.com/asn/37678
 5 | 58453 | CMI-INT-HK - China Mobile International Limited | 23 | APNIC | HK | https://www.peeringdb.com/asn/58453
+5 | 137409 | GSLNETWORKS-AS-AP - GSL Networks Pty LTD | 44 | APNIC | AU | https://www.peeringdb.com/asn/137409
 4 | 12713 | OTEGlobe Ote SA (Hellenic Telecommunications Organisation) | 632 | RIPE | GR | https://www.peeringdb.com/asn/12713
 4 | 24482 | SGGS-AS-AP - SG.GS | 257 | APNIC | SG | https://www.peeringdb.com/asn/24482
 4 | 24691 | TOGOTEL-AS - IDDQD-AS | 6096 | RIPE | TG | https://www.peeringdb.com/asn/24691
 4 | 36351 | SOFTLAYER - IBM Cloud | 2236 | ARIN | US | https://www.peeringdb.com/asn/36351
 4 | 37273 | Bandwidth and Cloud Services Group Ltd - Bandwidth and Cloud Services Group Ltd | 1002 | AFRINIC | UG | https://www.peeringdb.com/asn/37273
 4 | 64049 | RJIPL-SG - Reliance Jio Infocomm Pte Ltd Singapore | 69 | APNIC | SG | https://www.peeringdb.com/asn/64049
-4 | 137409 | GSLNETWORKS-AS-AP - GSL Networks Pty LTD | 44 | APNIC | AU | https://www.peeringdb.com/asn/137409
 3 | 9505 | TWGATE-AP - Taiwan Internet Gateway | 551 | APNIC | TW | https://www.peeringdb.com/asn/9505
 3 | 12703 | PULSANT-AS Pulsant (Scotland) Ltd | 1224 | RIPE | GB | https://www.peeringdb.com/asn/12703
 3 | 23764 | CTGNet - CTGNet | 37 | APNIC | HK | https://www.peeringdb.com/asn/23764
@@ -61,7 +61,6 @@ Filtered prefixes @ https://alice-rs.linx.net | ASN | AS-NAME | AS Rank | Source
 1 | 6057 | AS6057 - Administracion Nacional de Telecomunicaciones | 539 | LACNIC | UY | https://www.peeringdb.com/asn/6057
 1 | 6204 | ZET-NET ZET Communications S.R.L. | 71 | RIPE | RO | https://www.peeringdb.com/asn/6204
 1 | 6866 | CYTA-NETWORK Cyprus Telecommunications Authority | 1041 | RIPE | CY | https://www.peeringdb.com/asn/6866
-1 | 7552 | VIETEL-AS-AP - Viettel Group | 192 | APNIC | VN | https://www.peeringdb.com/asn/7552
 1 | 8220 | COLT COLT Technology Services Group Limited | 49 | RIPE | GB | https://www.peeringdb.com/asn/8220
 1 | 8262 | EVOLINK-AS Evolink EAD | 542 | RIPE | BG | https://www.peeringdb.com/asn/8262
 1 | 8452 | TE-AS - IDDQD-AS | 126 | RIPE | EG | https://www.peeringdb.com/asn/8452
