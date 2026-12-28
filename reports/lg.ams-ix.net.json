@@ -1,6 +1,6 @@
 [
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "832",
+        "Filtered prefixes @ https://lg.ams-ix.net": "818",
         "ASN": "4761",
         "AS-NAME": "INDOSAT-INP-AP - INDOSAT Internet Network Provider",
         "AS Rank": "384",
@@ -36,7 +36,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/6939"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "532",
+        "Filtered prefixes @ https://lg.ams-ix.net": "534",
         "ASN": "47794",
         "AS-NAME": "ATHEEB-AS Etihad GO Company For communications",
         "AS Rank": "1209",
@@ -72,7 +72,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/37100"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "234",
+        "Filtered prefixes @ https://lg.ams-ix.net": "232",
         "ASN": "6204",
         "AS-NAME": "ZET-NET ZET Communications S.R.L.",
         "AS Rank": "71",
@@ -99,9 +99,9 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/12695"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "140",
+        "Filtered prefixes @ https://lg.ams-ix.net": "138",
         "ASN": "196844",
-        "AS-NAME": "NA",
+        "AS-NAME": "PIONIER-AS-ams-ix Institute of Bioorganic Chemistry Polish Academy of Science, Poznan Supercomputing and Networking Center",
         "AS Rank": "242",
         "Source": "RIPE",
         "Country": "PL",
@@ -117,7 +117,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/43727"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "116",
+        "Filtered prefixes @ https://lg.ams-ix.net": "117",
         "ASN": "20804",
         "AS-NAME": "ASN-TELENERGO Exatel S.A.",
         "AS Rank": "89",
@@ -144,7 +144,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/7713"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "104",
+        "Filtered prefixes @ https://lg.ams-ix.net": "102",
         "ASN": "4657",
         "AS-NAME": "STARHUB-INTERNET - StarHub Ltd",
         "AS Rank": "222",
@@ -162,7 +162,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/36994"
     },
     {
-        "Filtered prefixes @ https://lg.ams-ix.net": "92",
+        "Filtered prefixes @ https://lg.ams-ix.net": "90",
         "ASN": "134548",
         "AS-NAME": "DXTL-HK - DXTL Tseung Kwan O Service",
         "AS Rank": "4989",
@@ -181,21 +181,21 @@
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "64",
-        "ASN": "1103",
-        "AS-NAME": "SURFNET-NL SURF B.V.",
-        "AS Rank": "1201",
-        "Source": "RIPE",
-        "Country": "NL",
-        "PeeringDB link": "https://www.peeringdb.com/asn/1103"
-    },
-    {
-        "Filtered prefixes @ https://lg.ams-ix.net": "64",
         "ASN": "61955",
         "AS-NAME": "ColocationIX-AS ColocationIX GmbH",
         "AS Rank": "3642",
         "Source": "RIPE",
         "Country": "DE",
         "PeeringDB link": "https://www.peeringdb.com/asn/61955"
+    },
+    {
+        "Filtered prefixes @ https://lg.ams-ix.net": "62",
+        "ASN": "1103",
+        "AS-NAME": "SURFNET-NL SURF B.V.",
+        "AS Rank": "1201",
+        "Source": "RIPE",
+        "Country": "NL",
+        "PeeringDB link": "https://www.peeringdb.com/asn/1103"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "62",
@@ -217,6 +217,15 @@
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "62",
+        "ASN": "28458",
+        "AS-NAME": "AS28458 - IENTC S DE RL DE CV",
+        "AS Rank": "601",
+        "Source": "LACNIC",
+        "Country": "MX",
+        "PeeringDB link": "https://www.peeringdb.com/asn/28458"
+    },
+    {
+        "Filtered prefixes @ https://lg.ams-ix.net": "62",
         "ASN": "45629",
         "AS-NAME": "JASTEL-NETWORK-TH-AP - JasTel Network International Gateway",
         "AS Rank": "424",
@@ -235,12 +244,12 @@
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "60",
-        "ASN": "28458",
-        "AS-NAME": "AS28458 - IENTC S DE RL DE CV",
-        "AS Rank": "601",
-        "Source": "LACNIC",
-        "Country": "MX",
-        "PeeringDB link": "https://www.peeringdb.com/asn/28458"
+        "ASN": "57463",
+        "AS-NAME": "NetIX NetIX Communications JSC",
+        "AS Rank": "81267",
+        "Source": "RIPE",
+        "Country": "BG",
+        "PeeringDB link": "https://www.peeringdb.com/asn/57463"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "54",
@@ -259,15 +268,6 @@
         "Source": "APNIC",
         "Country": "TH",
         "PeeringDB link": "https://www.peeringdb.com/asn/4651"
-    },
-    {
-        "Filtered prefixes @ https://lg.ams-ix.net": "52",
-        "ASN": "57463",
-        "AS-NAME": "NetIX NetIX Communications JSC",
-        "AS Rank": "81267",
-        "Source": "RIPE",
-        "Country": "BG",
-        "PeeringDB link": "https://www.peeringdb.com/asn/57463"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "48",
@@ -369,6 +369,15 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/1031"
     },
     {
+        "Filtered prefixes @ https://lg.ams-ix.net": "21",
+        "ASN": "199524",
+        "AS-NAME": "GCORE G-Core Labs S.A.",
+        "AS Rank": "360",
+        "Source": "RIPE",
+        "Country": "LU",
+        "PeeringDB link": "https://www.peeringdb.com/asn/199524"
+    },
+    {
         "Filtered prefixes @ https://lg.ams-ix.net": "20",
         "ASN": "8732",
         "AS-NAME": "COMCOR-AS JSC Comcor",
@@ -439,15 +448,6 @@
         "Source": "APNIC",
         "Country": "SG",
         "PeeringDB link": "https://www.peeringdb.com/asn/139341"
-    },
-    {
-        "Filtered prefixes @ https://lg.ams-ix.net": "18",
-        "ASN": "199524",
-        "AS-NAME": "GCORE G-Core Labs S.A.",
-        "AS Rank": "360",
-        "Source": "RIPE",
-        "Country": "LU",
-        "PeeringDB link": "https://www.peeringdb.com/asn/199524"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "18",
@@ -623,7 +623,7 @@
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "6",
         "ASN": "44600",
-        "AS-NAME": "NA",
+        "AS-NAME": "GT-AS \"GIGATRANS UKRAINE\", LLC",
         "AS Rank": "475",
         "Source": "RIPE",
         "Country": "UA",
@@ -844,15 +844,6 @@
         "Source": "RIPE",
         "Country": "AT",
         "PeeringDB link": "https://www.peeringdb.com/asn/5404"
-    },
-    {
-        "Filtered prefixes @ https://lg.ams-ix.net": "2",
-        "ASN": "6057",
-        "AS-NAME": "AS6057 - Administracion Nacional de Telecomunicaciones",
-        "AS Rank": "539",
-        "Source": "LACNIC",
-        "Country": "UY",
-        "PeeringDB link": "https://www.peeringdb.com/asn/6057"
     },
     {
         "Filtered prefixes @ https://lg.ams-ix.net": "2",
