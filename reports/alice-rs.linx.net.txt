@@ -1,11 +1,11 @@
 Filtered prefixes @ https://alice-rs.linx.net | ASN | AS-NAME | AS Rank | Source | Country | PeeringDB link
-326 | 6939 | HURRICANE - Hurricane Electric LLC | 7 | ARIN | US | https://www.peeringdb.com/asn/6939
+330 | 6939 | HURRICANE - Hurricane Electric LLC | 7 | ARIN | US | https://www.peeringdb.com/asn/6939
 236 | 37100 | SEACOM Limited - SEACOM Limited | 90 | AFRINIC | MU | https://www.peeringdb.com/asn/37100
 104 | 36994 | Vodacom - Vodacom | 654 | AFRINIC | ZA | https://www.peeringdb.com/asn/36994
 95 | 4800 | LINTASARTA-AS-AP - PT Aplikanusa Lintasarta | 112 | APNIC | ID | https://www.peeringdb.com/asn/4800
 82 | 4775 | GLOBE-TELECOM-AS - Globe Telecoms | 381 | APNIC | PH | https://www.peeringdb.com/asn/4775
 56 | 7713 | telkomnet-as-ap - PT Telekomunikasi Indonesia | 57 | APNIC | ID | https://www.peeringdb.com/asn/7713
-51 | 37662 | West Indian Ocean Cable Company - West Indian Ocean Cable Company | 88 | AFRINIC | MU | https://www.peeringdb.com/asn/37662
+50 | 37662 | West Indian Ocean Cable Company - West Indian Ocean Cable Company | 88 | AFRINIC | MU | https://www.peeringdb.com/asn/37662
 47 | 4651 | NTPCL-AS-AP - National Telecom Public Company Limited | 210 | APNIC | TH | https://www.peeringdb.com/asn/4651
 35 | 37119 | UNITEL SA - UNITEL SA | 1325 | AFRINIC | AO | https://www.peeringdb.com/asn/37119
 34 | 2018 | Tertiary Education and Research Network of South Africa - Tertiary Education and Research Network of South Africa | 3108 | AFRINIC | ZA | https://www.peeringdb.com/asn/2018
@@ -17,15 +17,15 @@ Filtered prefixes @ https://alice-rs.linx.net | ASN | AS-NAME | AS Rank | Source
 16 | 51561 | AS-ICUK ICUK Computing Services Limited | 6248 | RIPE | GB | https://www.peeringdb.com/asn/51561
 15 | 16247 | M247-UK Convergence Group (Wireless) Networks Limited | 2910 | RIPE | GB | https://www.peeringdb.com/asn/16247
 15 | 29119 | SERVIHOSTING-AS AIRE NETWORKS DEL MEDITERRANEO SL UNIPERSONAL | 149 | RIPE | ES | https://www.peeringdb.com/asn/29119
-14 | 3213 | BOGONS-ASN Bogons Ltd | 6654 | RIPE | GB | https://www.peeringdb.com/asn/3213
+14 | 3213 | NA | 6654 | RIPE | GB | https://www.peeringdb.com/asn/3213
 13 | 44735 | SIP-ASN Nova hf | 974 | RIPE | IS | https://www.peeringdb.com/asn/44735
 13 | 57463 | NetIX NetIX Communications JSC | 81267 | RIPE | BG | https://www.peeringdb.com/asn/57463
 12 | 9930 | TTNET-MY - TIME dotCom Berhad No. 14, Jalan Majistret U1/26 Hicom Glenmarie Industrial Park 40150 Shah Alam Selangor, Malaysia | 407 | APNIC | MY | https://www.peeringdb.com/asn/9930
 11 | 60171 | AFRIX-AS AFR-IX TELECOM S.A. | 167 | RIPE | ES | https://www.peeringdb.com/asn/60171
+9 | 137409 | GSLNETWORKS-AS-AP - GSL Networks Pty LTD | 44 | APNIC | AU | https://www.peeringdb.com/asn/137409
 8 | 9498 | BBIL-AP - BHARTI Airtel Ltd. | 21 | APNIC | IN | https://www.peeringdb.com/asn/9498
 8 | 33763 | Paratus Telecommunications Limited - Paratus Telecommunications Limited | 445 | AFRINIC | MU | https://www.peeringdb.com/asn/33763
 8 | 56595 | FLUENCY Commsworld Ltd | 1417 | RIPE | GB | https://www.peeringdb.com/asn/56595
-7 | 37035 | MIC TANZANIA LTD - MIC TANZANIA LTD | 627 | AFRINIC | TZ | https://www.peeringdb.com/asn/37035
 6 | 13237 | LAMBDANET-AS euNetworks GmbH | 195 | RIPE | DE | https://www.peeringdb.com/asn/13237
 6 | 15412 | FLAG-AS Flag Telecom UK Limited | 42 | RIPE | GB | https://www.peeringdb.com/asn/15412
 6 | 16637 | MTN SA - MTN SA | 212 | AFRINIC | ZA | https://www.peeringdb.com/asn/16637
@@ -34,7 +34,6 @@ Filtered prefixes @ https://alice-rs.linx.net | ASN | AS-NAME | AS Rank | Source
 5 | 37468 | Angola Cables - Angola Cables | 22 | AFRINIC | AO | https://www.peeringdb.com/asn/37468
 5 | 37678 | BOTSWANA FIBRE NETWORKS (Proprietary) Limited - BOTSWANA FIBRE NETWORKS (Proprietary) Limited | 1648 | AFRINIC | BW | https://www.peeringdb.com/asn/37678
 5 | 58453 | CMI-INT-HK - China Mobile International Limited | 23 | APNIC | HK | https://www.peeringdb.com/asn/58453
-5 | 137409 | GSLNETWORKS-AS-AP - GSL Networks Pty LTD | 44 | APNIC | AU | https://www.peeringdb.com/asn/137409
 4 | 12713 | OTEGlobe Ote SA (Hellenic Telecommunications Organisation) | 632 | RIPE | GR | https://www.peeringdb.com/asn/12713
 4 | 24482 | SGGS-AS-AP - SG.GS | 257 | APNIC | SG | https://www.peeringdb.com/asn/24482
 4 | 24691 | TOGOTEL-AS - IDDQD-AS | 6096 | RIPE | TG | https://www.peeringdb.com/asn/24691
@@ -57,6 +56,7 @@ Filtered prefixes @ https://alice-rs.linx.net | ASN | AS-NAME | AS Rank | Source
 2 | 55329 | TELCOTECH-KH - Telcotech Ltd. | 1174 | APNIC | KH | https://www.peeringdb.com/asn/55329
 2 | 55818 | MCIX-AS-AP - MC-IX Matrix Internet Exchange RS-1 | 29734 | APNIC | ID | https://www.peeringdb.com/asn/55818
 2 | 204050 | Yoti Yoti Ltd | 36216 | RIPE | GB | https://www.peeringdb.com/asn/204050
+1 | 1031 | PEER1-1031 - PEER 1031 LLC | 28 | ARIN | US | https://www.peeringdb.com/asn/1031
 1 | 2635 | AUTOMATTIC - Automattic, Inc | 15370 | ARIN | US | https://www.peeringdb.com/asn/2635
 1 | 5377 | MARLINK-EMEA Marlink AS | 4360 | RIPE | NO | https://www.peeringdb.com/asn/5377
 1 | 6057 | AS6057 - Administracion Nacional de Telecomunicaciones | 539 | LACNIC | UY | https://www.peeringdb.com/asn/6057
