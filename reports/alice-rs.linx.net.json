@@ -1,6 +1,6 @@
 [
     {
-        "Filtered prefixes @ https://alice-rs.linx.net": "330",
+        "Filtered prefixes @ https://alice-rs.linx.net": "334",
         "ASN": "6939",
         "AS-NAME": "HURRICANE - Hurricane Electric LLC",
         "AS Rank": "7",
@@ -9,7 +9,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/6939"
     },
     {
-        "Filtered prefixes @ https://alice-rs.linx.net": "236",
+        "Filtered prefixes @ https://alice-rs.linx.net": "238",
         "ASN": "37100",
         "AS-NAME": "SEACOM Limited - SEACOM Limited",
         "AS Rank": "90",
@@ -63,7 +63,7 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/37662"
     },
     {
-        "Filtered prefixes @ https://alice-rs.linx.net": "47",
+        "Filtered prefixes @ https://alice-rs.linx.net": "48",
         "ASN": "4651",
         "AS-NAME": "NTPCL-AS-AP - National Telecom Public Company Limited",
         "AS Rank": "210",
@@ -99,15 +99,6 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/39386"
     },
     {
-        "Filtered prefixes @ https://alice-rs.linx.net": "29",
-        "ASN": "30844",
-        "AS-NAME": "LIQUID-AS Liquid Telecommunications Ltd",
-        "AS Rank": "113",
-        "Source": "RIPE",
-        "Country": "GB",
-        "PeeringDB link": "https://www.peeringdb.com/asn/30844"
-    },
-    {
         "Filtered prefixes @ https://alice-rs.linx.net": "27",
         "ASN": "4788",
         "AS-NAME": "TTSSB-MY - TM TECHNOLOGY SERVICES SDN. BHD.",
@@ -117,9 +108,18 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/4788"
     },
     {
+        "Filtered prefixes @ https://alice-rs.linx.net": "27",
+        "ASN": "30844",
+        "AS-NAME": "LIQUID-AS Liquid Telecommunications Ltd",
+        "AS Rank": "113",
+        "Source": "RIPE",
+        "Country": "GB",
+        "PeeringDB link": "https://www.peeringdb.com/asn/30844"
+    },
+    {
         "Filtered prefixes @ https://alice-rs.linx.net": "25",
         "ASN": "9145",
-        "AS-NAME": "EWETEL EWE TEL GmbH",
+        "AS-NAME": "NA",
         "AS Rank": "667",
         "Source": "RIPE",
         "Country": "DE",
@@ -164,7 +164,7 @@
     {
         "Filtered prefixes @ https://alice-rs.linx.net": "14",
         "ASN": "3213",
-        "AS-NAME": "NA",
+        "AS-NAME": "BOGONS-ASN Bogons Ltd",
         "AS Rank": "6654",
         "Source": "RIPE",
         "Country": "GB",
@@ -271,12 +271,30 @@
     },
     {
         "Filtered prefixes @ https://alice-rs.linx.net": "6",
+        "ASN": "37468",
+        "AS-NAME": "Angola Cables - Angola Cables",
+        "AS Rank": "22",
+        "Source": "AFRINIC",
+        "Country": "AO",
+        "PeeringDB link": "https://www.peeringdb.com/asn/37468"
+    },
+    {
+        "Filtered prefixes @ https://alice-rs.linx.net": "6",
         "ASN": "38880",
         "AS-NAME": "M21-AS-AP - Micron21 Datacentre Pty Ltd",
         "AS Rank": "2965",
         "Source": "APNIC",
         "Country": "AU",
         "PeeringDB link": "https://www.peeringdb.com/asn/38880"
+    },
+    {
+        "Filtered prefixes @ https://alice-rs.linx.net": "6",
+        "ASN": "61049",
+        "AS-NAME": "EXASCALE Exascale Ltd",
+        "AS Rank": "316",
+        "Source": "RIPE",
+        "Country": "GB",
+        "PeeringDB link": "https://www.peeringdb.com/asn/61049"
     },
     {
         "Filtered prefixes @ https://alice-rs.linx.net": "5",
@@ -286,15 +304,6 @@
         "Source": "APNIC",
         "Country": "BD",
         "PeeringDB link": "https://www.peeringdb.com/asn/17494"
-    },
-    {
-        "Filtered prefixes @ https://alice-rs.linx.net": "5",
-        "ASN": "37468",
-        "AS-NAME": "Angola Cables - Angola Cables",
-        "AS Rank": "22",
-        "Source": "AFRINIC",
-        "Country": "AO",
-        "PeeringDB link": "https://www.peeringdb.com/asn/37468"
     },
     {
         "Filtered prefixes @ https://alice-rs.linx.net": "5",
@@ -313,15 +322,6 @@
         "Source": "APNIC",
         "Country": "HK",
         "PeeringDB link": "https://www.peeringdb.com/asn/58453"
-    },
-    {
-        "Filtered prefixes @ https://alice-rs.linx.net": "4",
-        "ASN": "12713",
-        "AS-NAME": "OTEGlobe Ote SA (Hellenic Telecommunications Organisation)",
-        "AS Rank": "632",
-        "Source": "RIPE",
-        "Country": "GR",
-        "PeeringDB link": "https://www.peeringdb.com/asn/12713"
     },
     {
         "Filtered prefixes @ https://alice-rs.linx.net": "4",
@@ -361,12 +361,30 @@
     },
     {
         "Filtered prefixes @ https://alice-rs.linx.net": "4",
+        "ASN": "52025",
+        "AS-NAME": "PARADOXNETWORKS-LIMITED ParadoxNetworks Limited",
+        "AS Rank": "269",
+        "Source": "RIPE",
+        "Country": "GB",
+        "PeeringDB link": "https://www.peeringdb.com/asn/52025"
+    },
+    {
+        "Filtered prefixes @ https://alice-rs.linx.net": "4",
         "ASN": "64049",
         "AS-NAME": "RJIPL-SG - Reliance Jio Infocomm Pte Ltd Singapore",
         "AS Rank": "69",
         "Source": "APNIC",
         "Country": "SG",
         "PeeringDB link": "https://www.peeringdb.com/asn/64049"
+    },
+    {
+        "Filtered prefixes @ https://alice-rs.linx.net": "3",
+        "ASN": "3462",
+        "AS-NAME": "HINET - Data Communication Business Group",
+        "AS Rank": "428",
+        "Source": "APNIC",
+        "Country": "TW",
+        "PeeringDB link": "https://www.peeringdb.com/asn/3462"
     },
     {
         "Filtered prefixes @ https://alice-rs.linx.net": "3",
@@ -423,6 +441,33 @@
         "PeeringDB link": "https://www.peeringdb.com/asn/34224"
     },
     {
+        "Filtered prefixes @ https://alice-rs.linx.net": "3",
+        "ASN": "35200",
+        "AS-NAME": "TransitX-Ltd TransitX Ltd",
+        "AS Rank": "715",
+        "Source": "RIPE",
+        "Country": "GB",
+        "PeeringDB link": "https://www.peeringdb.com/asn/35200"
+    },
+    {
+        "Filtered prefixes @ https://alice-rs.linx.net": "3",
+        "ASN": "38158",
+        "AS-NAME": "CBN-AS-ID - PT. Cyberindo Aditama",
+        "AS Rank": "131",
+        "Source": "APNIC",
+        "Country": "ID",
+        "PeeringDB link": "https://www.peeringdb.com/asn/38158"
+    },
+    {
+        "Filtered prefixes @ https://alice-rs.linx.net": "2",
+        "ASN": "835",
+        "AS-NAME": "GOCODEIT-EDGE - GoCodeIT Inc",
+        "AS Rank": "376",
+        "Source": "ARIN",
+        "Country": "CA",
+        "PeeringDB link": "https://www.peeringdb.com/asn/835"
+    },
+    {
         "Filtered prefixes @ https://alice-rs.linx.net": "2",
         "ASN": "1828",
         "AS-NAME": "UNITAS - Unitas Global",
@@ -469,15 +514,6 @@
     },
     {
         "Filtered prefixes @ https://alice-rs.linx.net": "2",
-        "ASN": "38158",
-        "AS-NAME": "CBN-AS-ID - PT. Cyberindo Aditama",
-        "AS Rank": "131",
-        "Source": "APNIC",
-        "Country": "ID",
-        "PeeringDB link": "https://www.peeringdb.com/asn/38158"
-    },
-    {
-        "Filtered prefixes @ https://alice-rs.linx.net": "2",
         "ASN": "39737",
         "AS-NAME": "Prime-Telecom-AS Prime Telecom srl",
         "AS Rank": "416",
@@ -511,6 +547,15 @@
         "Source": "RIPE",
         "Country": "GB",
         "PeeringDB link": "https://www.peeringdb.com/asn/204050"
+    },
+    {
+        "Filtered prefixes @ https://alice-rs.linx.net": "2",
+        "ASN": "215638",
+        "AS-NAME": "AS-CILIX-LIMITED Cilix Limited",
+        "AS Rank": "503",
+        "Source": "RIPE",
+        "Country": "GB",
+        "PeeringDB link": "https://www.peeringdb.com/asn/215638"
     },
     {
         "Filtered prefixes @ https://alice-rs.linx.net": "1",
@@ -604,6 +649,24 @@
     },
     {
         "Filtered prefixes @ https://alice-rs.linx.net": "1",
+        "ASN": "9002",
+        "AS-NAME": "RETN-AS RETN Limited",
+        "AS Rank": "11",
+        "Source": "RIPE",
+        "Country": "GB",
+        "PeeringDB link": "https://www.peeringdb.com/asn/9002"
+    },
+    {
+        "Filtered prefixes @ https://alice-rs.linx.net": "1",
+        "ASN": "9304",
+        "AS-NAME": "HUTCHISON-AS-AP - HGC Global Communications Limited",
+        "AS Rank": "74",
+        "Source": "APNIC",
+        "Country": "HK",
+        "PeeringDB link": "https://www.peeringdb.com/asn/9304"
+    },
+    {
+        "Filtered prefixes @ https://alice-rs.linx.net": "1",
         "ASN": "9381",
         "AS-NAME": "HKBNES-AS-AP - HKBN Enterprise Solutions HK Limited",
         "AS Rank": "640",
@@ -623,7 +686,7 @@
     {
         "Filtered prefixes @ https://alice-rs.linx.net": "1",
         "ASN": "12969",
-        "AS-NAME": "Vodafone_Iceland Ljosleidarinn ehf",
+        "AS-NAME": "NA",
         "AS Rank": "1586",
         "Source": "RIPE",
         "Country": "IS",
@@ -655,15 +718,6 @@
         "Source": "APNIC",
         "Country": "US",
         "PeeringDB link": "https://www.peeringdb.com/asn/24429"
-    },
-    {
-        "Filtered prefixes @ https://alice-rs.linx.net": "1",
-        "ASN": "35200",
-        "AS-NAME": "TransitX-Ltd TransitX Ltd",
-        "AS Rank": "715",
-        "Source": "RIPE",
-        "Country": "GB",
-        "PeeringDB link": "https://www.peeringdb.com/asn/35200"
     },
     {
         "Filtered prefixes @ https://alice-rs.linx.net": "1",
